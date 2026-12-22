@@ -13,19 +13,23 @@ I build reliable software systems that combine backend engineering, artificial i
 
 ## Technical expertise
 
-| Area | Technologies and practices |
+| Area | Technologies & capabilities |
 | --- | --- |
-| Backend & data | PHP, MySQL, SQL, REST APIs |
-| Applied AI | LLM integration, structured data extraction, document processing, agent workflows |
-| Infrastructure | Docker, Linux, deployment pipelines, CI/CD |
-| Engineering | System design, Git, code review, automated testing |
+| Backend Engineering | PHP, Python, REST API design, backend services, system integration |
+| Data Engineering | MySQL, SQL optimization, data modeling, document processing pipelines |
+| Applied AI & LLMs | OpenAI, Anthropic, structured extraction, model integration, fine-tuning |
+| Agentic AI | Multi-agent orchestration, context management, model routing, human-in-the-loop workflows |
+| Infrastructure & DevOps | Docker, Linux, Git, SVN, CI/CD, server management, deployment strategies |
+| Software Architecture | System design, scalability, business rule engines, reliability, disaster recovery |
+| Engineering Practices | Test-driven development, code review, automated testing, technical documentation |
 
 ## Currently exploring
 
-- Reliable multi-agent orchestration, evaluation, and observability
-- Python for production AI applications and model experimentation
-- Local model inference, performance, and cost optimization
-- Cloud-native architecture and AI security
+- Advanced LLM evaluation and observability
+- Local inference, quantization and model optimization
+- Kubernetes and cloud-native architecture
+- Advanced Python for production AI systems
+- AI security and governance
 
 ## Projects
 
