@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Usama Bhutto
 
-<!--
-**bhuttousa7/bhuttousa7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Backend & Applied AI Engineer · Germany**
 
-Here are some ideas to get you started:
+I build reliable software systems that combine backend engineering, artificial intelligence, and production infrastructure. My work focuses on turning complex business requirements into maintainable, testable, and dependable software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Professional focus
+
+- Backend architecture, APIs, and business workflow automation
+- Applied AI and intelligent document processing
+- LLM integration and agent-based software engineering workflows
+- Production reliability, deployment, and infrastructure
+
+## Technical expertise
+
+| Area | Technologies and practices |
+| --- | --- |
+| Backend & data | PHP, MySQL, SQL, REST APIs |
+| Applied AI | LLM integration, structured data extraction, document processing, agent workflows |
+| Infrastructure | Docker, Linux, deployment pipelines, CI/CD |
+| Engineering | System design, Git, code review, automated testing |
+
+## Currently exploring
+
+- Reliable multi-agent orchestration, evaluation, and observability
+- Python for production AI applications and model experimentation
+- Local model inference, performance, and cost optimization
+- Cloud-native architecture and AI security
+
+## Projects
+
+- [Personal engineering portfolio](https://github.com/bhuttousa7/usama-portfolio) — professional experience and selected work.
+
+I'm developing independent AI engineering projects with a focus on reproducible experiments, measurable results, and sound architecture.
+
+## Connect
+
+[LinkedIn](https://linkedin.com/in/bhuttousama) · [Portfolio repository](https://github.com/bhuttousa7/usama-portfolio)
+
