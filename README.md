@@ -39,5 +39,5 @@ I'm developing independent AI engineering projects with a focus on reproducible 
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/bhuttousama) · [Portfolio repository](https://github.com/bhuttousa7/usama-portfolio)
+[LinkedIn](https://linkedin.com/in/usama-bhutto) · [Portfolio repository](https://github.com/bhuttousa7/usama-portfolio)
 
